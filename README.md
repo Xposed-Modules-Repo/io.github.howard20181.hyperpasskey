@@ -7,7 +7,7 @@
 All conditions must be met simultaneously.
 
 - HyperOS
-- Android 15~16
+- Android 14+
 - CN 版 / CN ROM
 - 预置谷歌基础服务 / Pre-installed Basic Google services
 
